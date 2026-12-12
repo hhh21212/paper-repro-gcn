@@ -2,7 +2,7 @@
 
 复现论文：*Semi-Supervised Classification with Graph Convolutional Networks* (Kipf & Welling, ICLR 2017)
 
-> **仓库现在的定位**：这是我（陈亦州）**从零学习并亲自复现**的记录。
+> **仓库现在的定位**：这是我（陈泓旭）**从零学习并亲自复现**的记录。
 > 2026-11-02 之前仓库里的实现由 AI 生成、我本人没有参与，已整体移入 `baseline/`，只作对照参考，**不算我的复现成果**。
 > 学习计划与考核方式见 `D:\Dev\Projects\learning\PLAN.md`。
 
